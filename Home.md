@@ -24,6 +24,6 @@ The goal is having a basic exposure to information technology to remove any ment
 
 ***
 
-Specifications of computer that will be used for demonstration purposes:
+### [Specifications of computer that will be used for demonstration purposes:](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Specifications-of-computer-that-will-be-used-for-demonstration-purposes)
 
 i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size) monitor
