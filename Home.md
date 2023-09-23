@@ -21,3 +21,9 @@ The goal is having a basic exposure to information technology to remove any ment
 1 computer per kid besides the one for demonstration with the instructor.
 
 **Class time:** 1 session of 30 minutes per week
+
+***
+
+Specifications of computer that will be used for demonstration purposes:
+
+i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size) monitor
