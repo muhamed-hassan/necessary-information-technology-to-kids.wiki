@@ -4,11 +4,11 @@
   - [keyboard](https://en.wikipedia.org/wiki/Computer_keyboard)
   - [monitor](https://en.wikipedia.org/wiki/Computer_monitor)
   - [headset](https://en.wikipedia.org/wiki/Audio_headset) / [headphone](https://en.wikipedia.org/wiki/Headphones)
-  - [printer](wiki link here)
+  - [printer](https://en.wikipedia.org/wiki/Printer_(computing))
 * How to turn on/off the desktop computer?
 * How to use basic programs as:
-  - [audio/video player](windows media player wiki link)
-  - [paint](wiki link)
-  - [photo viewer](wiki link here)
-  - [notepad](wiki link here)
-  - [web browser (chrome)](wiki link here of chrome)
+  - [audio/video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
+  - [paint](https://en.wikipedia.org/wiki/Microsoft_Paint)
+  - [photo viewer](https://en.wikipedia.org/wiki/Windows_Photo_Viewer)
+  - [notepad](https://en.wikipedia.org/wiki/Windows_Notepad)
+  - [web browser (chrome)](https://en.wikipedia.org/wiki/Google_Chrome)
