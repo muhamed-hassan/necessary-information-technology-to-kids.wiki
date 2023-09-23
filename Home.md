@@ -1,4 +1,4 @@
-Basic computer usage in [native language](https://en.wikipedia.org/wiki/First_language) should be taught ONLY during the elementary phase without any other shit as unjustified programming languages or illogical contents. Even if this elementary phase 😀 still under construction. It can be taught using mature relatives or parents AKA grandparents home-summer-school.
+Basic computer usage in [native language](https://en.wikipedia.org/wiki/First_language) should be taught ONLY during the elementary phase without any other shit as unjustified programming languages or illogical contents. Even if this elementary phase 😀 still under construction. It can be [taught](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors) using mature relatives or parents AKA grandparents home-summer-school.
 
 A visual to any explained component shall be made.
 
