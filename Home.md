@@ -13,3 +13,11 @@ Check out this [**`sample contents`**](https://github.com/muhamed-hassan/necessa
 Face to face test shall be made after each [term](https://en.wikipedia.org/wiki/Academic_term) to check the understanding of kids without the need to do any paper based ones.
 
 The goal is having a basic exposure to information technology to remove any mental blockers about them.
+
+***
+
+**Lab capacity:** 10 kids
+
+1 computer per kid besides the one for demonstration with the instructor.
+
+**Class time:** 1 session of 30 minutes per week
