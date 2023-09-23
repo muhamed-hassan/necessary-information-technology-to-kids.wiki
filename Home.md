@@ -7,3 +7,9 @@ A visual to any explained component shall be made.
 ***
 
 Check out this [**`sample contents`**](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Sample-contents) using [ms-windows os](https://en.wikipedia.org/wiki/Microsoft_Windows) computer.
+
+***
+
+Face to face test shall be made after each [term](https://en.wikipedia.org/wiki/Academic_term) to check the understanding of kids without the need to do any paper based ones.
+
+The goal is having a basic exposure to information technology to remove any mental blockers about them.
