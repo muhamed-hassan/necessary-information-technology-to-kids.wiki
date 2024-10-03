@@ -2,9 +2,9 @@
 
 ### Turning `on` computer:
 
-* Press power-button of computer
+* Press `power-button` of computer
 
-* Bypass the login screen as it says
+* Bypass the `login-screen` as it says
 
 ### Turning `off` computer:
 
