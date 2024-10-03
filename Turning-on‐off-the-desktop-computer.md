@@ -12,4 +12,7 @@
 
 * Select `shutdown` in [start-menu](https://en.wikipedia.org/wiki/Start_menu)
 
+***
+
+![6584774_msd](https://github.com/user-attachments/assets/4105d5be-7ca5-4014-9783-a2e2433ee696)
 
