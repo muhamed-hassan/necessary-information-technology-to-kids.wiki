@@ -6,7 +6,7 @@
   - [headset](https://en.wikipedia.org/wiki/Audio_headset) / [headphone](https://en.wikipedia.org/wiki/Headphones)
   - [printer](https://en.wikipedia.org/wiki/Printer_(computing))
 
-* [How to turn on/off the desktop computer?](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Turn-on-off-the-desktop-computer)
+* [How to turn on/off the desktop computer?](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Turning-on%E2%80%90off-the-desktop-computer)
 
 * How to use basic programs as:
   - [audio/video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
