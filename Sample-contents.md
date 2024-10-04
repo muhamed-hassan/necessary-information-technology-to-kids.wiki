@@ -13,4 +13,4 @@
   - [paint](https://en.wikipedia.org/wiki/Microsoft_Paint)
   - [photo viewer](https://en.wikipedia.org/wiki/Windows_Photo_Viewer)
   - [notepad](https://en.wikipedia.org/wiki/Windows_Notepad)
-  - [web browser (chrome)](https://en.wikipedia.org/wiki/Google_Chrome)
+  - [web browser](https://en.wikipedia.org/wiki/Google_Chrome)
