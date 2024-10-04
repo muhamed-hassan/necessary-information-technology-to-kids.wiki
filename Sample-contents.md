@@ -9,7 +9,7 @@
 * [How to turn on/off the desktop computer?](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Turning-on%E2%80%90off-the-desktop-computer)
 
 * How to use basic programs as:
-  - [audio/video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
+  - [audio / video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
   - [paint](https://en.wikipedia.org/wiki/Microsoft_Paint)
   - [photo viewer](https://en.wikipedia.org/wiki/Windows_Photo_Viewer)
   - [notepad](https://en.wikipedia.org/wiki/Windows_Notepad)
