@@ -1,3 +1,7 @@
 ![se2422h_cfp_00030lf090_bk](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/0ad4a558-86a9-479b-83f9-962312ffcc8a)
 
-![0c8f8bedb9ee84534af96673247c6caa558153ce570f4007a5ea8cd0fb9e174f](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/6ff63054-ed93-48d3-8526-83d1f58a6e62)
+![7000_1](https://github.com/user-attachments/assets/036785dd-795c-4b45-83a8-c259b14d36ce)
+
+![263455515-820c1c0b-3a98-467b-a973-acf0e01c995a](https://github.com/user-attachments/assets/f0ab9d92-6887-42fd-9d26-3f558c424eb0)
+
+![dell-slim-wired-keyboard-original-used-kimo-store-1](https://github.com/user-attachments/assets/e37f4a36-c082-4b8b-9798-730d9c63954d)
