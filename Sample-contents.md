@@ -14,3 +14,9 @@
   - [photo viewer](https://en.wikipedia.org/wiki/Windows_Photo_Viewer)
   - [notepad](https://en.wikipedia.org/wiki/Windows_Notepad)
   - [web browser](https://en.wikipedia.org/wiki/Google_Chrome)
+
+* Working with [folders](https://en.wikipedia.org/wiki/Directory_(computing)) and [files](https://en.wikipedia.org/wiki/Computer_file):
+  - How to create a new one from each
+  - How to delete an existing one from each
+  - How to copy each one to a certain destination 
+  - How to move each one to a certain destination
