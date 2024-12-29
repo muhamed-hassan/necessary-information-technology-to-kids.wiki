@@ -18,5 +18,3 @@
 * Working with [folders](https://en.wikipedia.org/wiki/Directory_(computing)) and [files](https://en.wikipedia.org/wiki/Computer_file):
   - How to create a new folder
   - How to delete an existing one from each one
-  - How to copy each one to a certain destination one
-  - How to move each one to a certain destination one
