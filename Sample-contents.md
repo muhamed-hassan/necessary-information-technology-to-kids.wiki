@@ -20,5 +20,5 @@
   - What is a file?
   - [How to create a new folder](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-create-a-new-folder)
   - [How to delete an existing one from each one](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-delete-an-existing-one-from-each-one)
-  - How to copy folder / file to a certain destination
+  - How to copy [folder](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-copy-a-folder-to-a-certain-destination) / file to a certain destination
   - How to move folder / file to a certain destination
