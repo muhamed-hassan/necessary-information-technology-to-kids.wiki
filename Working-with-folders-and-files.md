@@ -22,3 +22,14 @@
 
 ![3 - How to copy a folder to a certain destination](https://github.com/user-attachments/assets/a9c46998-5474-4aaf-943e-5ca273326bb9)
 
+***
+***
+
+# How to copy a file to a certain destination:
+
+![1 - How to copy a file to a certain destination](https://github.com/user-attachments/assets/787627b1-7c69-4b28-9b31-8223e4c9e433)
+
+![2 - How to copy a file to a certain destination](https://github.com/user-attachments/assets/7b0d131f-5397-402d-a015-f202cbcdf79f)
+
+![3 - How to copy a file to a certain destination](https://github.com/user-attachments/assets/39468f9a-c9aa-45b8-8585-0b048aa698f6)
+
