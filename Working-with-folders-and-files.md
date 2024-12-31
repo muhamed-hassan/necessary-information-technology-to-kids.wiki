@@ -44,4 +44,14 @@
 
 ![3 - How to move a folder to a certain destination](https://github.com/user-attachments/assets/18f17441-9b53-4eb3-ba96-df5938f941dd)
 
+***
+***
+
+# How to move a file to a certain destination:
+
+![1 - How to move a file to a certain destination](https://github.com/user-attachments/assets/30f5391a-0faa-4d15-a6e0-7326891c196d)
+
+![2 - How to move a file to a certain destination](https://github.com/user-attachments/assets/4d214940-7c8a-410c-9871-ce3a2842bbba)
+
+![3 - How to move a file to a certain destination](https://github.com/user-attachments/assets/8449e2c1-474a-4722-8f04-1be7b0d4021d)
 
