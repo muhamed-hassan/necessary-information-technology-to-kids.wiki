@@ -1,3 +1,5 @@
+![8c2133bc59b7dea5a6fb40725fe9e4dc](https://github.com/user-attachments/assets/be256384-d330-41be-9526-2e482819ca18)
+
 * What is a [desktop computer](https://en.wikipedia.org/wiki/Desktop_computer)?
 * What are the common peripherals that can be attached to desktop computer?
   - [mouse](https://en.wikipedia.org/wiki/Computer_mouse)
