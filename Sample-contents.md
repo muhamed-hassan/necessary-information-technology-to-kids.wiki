@@ -24,3 +24,9 @@
   - [How to delete an existing one from each one](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-delete-an-existing-one-from-each-one)
   - How to copy [folder](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-copy-a-folder-to-a-certain-destination) / [file](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-copy-a-file-to-a-certain-destination) to a certain destination
   - How to move [folder](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-move-a-folder-to-a-certain-destination) / [file](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-move-a-file-to-a-certain-destination) to a certain destination
+
+***
+***
+
+![397920020-f0ab9d92-6887-42fd-9d26-3f558c424eb0](https://github.com/user-attachments/assets/73372621-427a-4f81-bcae-76528246bdb7)
+
