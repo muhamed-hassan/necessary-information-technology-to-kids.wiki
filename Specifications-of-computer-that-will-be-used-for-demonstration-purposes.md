@@ -33,6 +33,10 @@
 
 # Extra peripherals:
 
+### [Headphone](https://en.wikipedia.org/wiki/Headphones):
+
 ![64c333b015580049b212b5e6-logitech-wired-usb-headset-stereo](https://github.com/user-attachments/assets/fcbe1dbb-740b-433c-95ba-31fd4b5bc8ea)
+
+### [Printer](https://en.wikipedia.org/wiki/Printer_(computing)):
 
 ![c07603095](https://github.com/user-attachments/assets/d17c2a6e-4400-4c00-94ba-ef21d973a799)
