@@ -26,7 +26,7 @@
 
 # [Keyboard](https://en.wikipedia.org/wiki/Computer_keyboard):
 
-![dell-slim-wired-keyboard-original-used-kimo-store-1](https://github.com/user-attachments/assets/e37f4a36-c082-4b8b-9798-730d9c63954d)
+![F7950930-01](https://github.com/user-attachments/assets/8a81e47d-accb-4073-b615-150528ff90b0)
 
 ***
 ***
