@@ -33,6 +33,6 @@
 
 # Extra peripherals:
 
-![81qvlpWgapL _AC_SL1500_](https://github.com/user-attachments/assets/9293037a-4c39-445e-a2cb-1bc06f40d051)
+![64c333b015580049b212b5e6-logitech-wired-usb-headset-stereo](https://github.com/user-attachments/assets/fcbe1dbb-740b-433c-95ba-31fd4b5bc8ea)
 
 ![c07603095](https://github.com/user-attachments/assets/d17c2a6e-4400-4c00-94ba-ef21d973a799)
