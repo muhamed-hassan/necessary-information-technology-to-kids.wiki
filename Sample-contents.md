@@ -1,6 +1,7 @@
 ![8c2133bc59b7dea5a6fb40725fe9e4dc](https://github.com/user-attachments/assets/be256384-d330-41be-9526-2e482819ca18)
 
 * What is a [desktop computer](https://en.wikipedia.org/wiki/Desktop_computer)?
+
 * What are the common peripherals that can be attached to a desktop computer?
   - [mouse](https://en.wikipedia.org/wiki/Computer_mouse)
   - [keyboard](https://en.wikipedia.org/wiki/Computer_keyboard)
@@ -9,6 +10,8 @@
   - [printer](https://en.wikipedia.org/wiki/Printer_(computing))
 
 * [How to turn on/off the desktop computer?](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Turning-on%E2%80%90off-the-desktop-computer)
+
+* What is the [internet](https://en.wikipedia.org/wiki/Internet)?
 
 * How to use basic programs as:
   - [audio / video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
