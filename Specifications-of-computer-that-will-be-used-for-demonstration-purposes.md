@@ -1,3 +1,8 @@
+i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size) monitor (wide one is preferred than the square one for better display)
+
+***
+***
+
 # [Monitor](https://en.wikipedia.org/wiki/Computer_monitor):
 
 ![se2422h_cfp_00030lf090_bk](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/0ad4a558-86a9-479b-83f9-962312ffcc8a)
