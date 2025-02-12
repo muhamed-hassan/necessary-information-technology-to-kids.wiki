@@ -1,3 +1,14 @@
+# [Power strip](https://en.wikipedia.org/wiki/Power_strip):
+
+Make sure the electricity ⚡ is turned on ✅.
+
+![3f0a678a-4686-4859-9b05-a738f15b5cd1](https://github.com/user-attachments/assets/2e86cd79-da66-45d4-a365-e64dcc004aaa)
+
+![61-606wZdVL _AC_SL1500_](https://github.com/user-attachments/assets/291b34e6-4555-4051-97d0-f350a212745c)
+
+***
+***
+
 # Instructions:
 
 ### Turning `on` computer:
