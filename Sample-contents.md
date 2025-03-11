@@ -28,6 +28,10 @@
   - How to copy [folder](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-copy-a-folder-to-a-certain-destination) / [file](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-copy-a-file-to-a-certain-destination) to a certain destination
   - How to move [folder](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-move-a-folder-to-a-certain-destination) / [file](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-folders-and-files#how-to-move-a-file-to-a-certain-destination) to a certain destination
 
+* Working with PDF files:
+  - What is a [PDF file](https://en.wikipedia.org/wiki/PDF)?
+  - How to open a PDF file
+
 ***
 ***
 
