@@ -1,3 +1,5 @@
+![Château_Frontenac_02](https://github.com/user-attachments/assets/c1d9b229-3229-4fbd-bc0c-38c35251f7b9)
+
 ![giphy-3](https://github.com/user-attachments/assets/01fb8fd0-9d2e-424d-b92e-b058403497f4)
 
 Basic computer usage in [native language](https://en.wikipedia.org/wiki/First_language) should be taught ONLY during the elementary phase without any other shit as unjustified programming languages or illogical contents. Even if this elementary phase 😀 still under construction. It can be [taught](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-be-an-effective-academic-demonstrator-after-passing-the-master-degree-as-teaching-assistants-and-professors) using mature relatives or parents AKA grandparents home-summer-school.
@@ -33,4 +35,4 @@ The goal is having a basic exposure to information technology to remove any ment
 ***
 ***
 
-[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
+# [Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
