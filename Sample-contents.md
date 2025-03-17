@@ -32,6 +32,9 @@
   - What is a [PDF file](https://en.wikipedia.org/wiki/PDF)?
   - How to open a PDF file
 
+* What is the [recycle bin](https://en.wikipedia.org/wiki/Trash_(computing))?
+  - How to empty it?
+
 ***
 ***
 
