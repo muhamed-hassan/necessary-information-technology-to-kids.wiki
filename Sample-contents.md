@@ -32,8 +32,8 @@
   - What is a [PDF file](https://en.wikipedia.org/wiki/PDF)?
   - How to open a PDF file
 
-* What is the [recycle bin](https://en.wikipedia.org/wiki/Trash_(computing))?
-  - How to empty it?
+* What is the [recycle bin 🗑️](https://en.wikipedia.org/wiki/Trash_(computing))?
+  - [How to empty it?](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Working-with-recycle-bin#how-to-empty-recycle-bin)
 
 ***
 ***
