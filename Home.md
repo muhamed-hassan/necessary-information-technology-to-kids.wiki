@@ -28,7 +28,7 @@ The goal is having a basic exposure to information technology to remove any ment
 
 ***
 
-### [Specifications of computer that will be used for demonstration purposes](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Specifications-of-computer-that-will-be-used-for-demonstration-purposes)
+# [Specifications of computer that will be used for demonstration purposes](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Specifications-of-computer-that-will-be-used-for-demonstration-purposes)
 
 ![statue-of-liberty-pictures-k9oaxjvpohoqu860](https://github.com/user-attachments/assets/ddc88057-52dc-43b1-bcb0-545912d58137)
 
