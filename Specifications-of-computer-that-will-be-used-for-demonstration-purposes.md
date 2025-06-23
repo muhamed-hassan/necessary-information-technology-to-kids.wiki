@@ -37,6 +37,12 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 # [Keyboard](https://en.wikipedia.org/wiki/Computer_keyboard):
 
+## with PS/2 cable:
+
+![HP-PS-2-Slim-Business-Keyboard-PS-2-N3R86AT-ABA](https://github.com/user-attachments/assets/126c80ff-8eb7-470d-895e-591a2895c598)
+
+## with USB cable:
+
 ![F7950930-01](https://github.com/user-attachments/assets/8a81e47d-accb-4073-b615-150528ff90b0)
 
 ***
