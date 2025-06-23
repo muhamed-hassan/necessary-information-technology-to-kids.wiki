@@ -7,6 +7,12 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 ![se2422h_cfp_00030lf090_bk](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/0ad4a558-86a9-479b-83f9-962312ffcc8a)
 
+### Computer monitor cables:
+
+![monitor-ports-feature-3718031](https://github.com/user-attachments/assets/ed176ade-6c40-4bbb-9ce7-7f29ba8baa2d)
+
+![display-connections-infograph1](https://github.com/user-attachments/assets/19e92a8e-f183-420e-848b-611b1e1aaa75)
+
 ***
 
 # [Case](https://en.wikipedia.org/wiki/Computer_case):
