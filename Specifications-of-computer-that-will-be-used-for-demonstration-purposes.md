@@ -19,6 +19,10 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 ![7000_1](https://github.com/user-attachments/assets/036785dd-795c-4b45-83a8-c259b14d36ce)
 
+![optiplex-7000t-gallery-2](https://github.com/user-attachments/assets/46461139-154e-4737-8feb-807db5146edd)
+
+![Hd87164ff6422408c9e33bed89156dde6K jpg_960x960q75](https://github.com/user-attachments/assets/0432950d-60d2-49d5-acc6-763c46e8763c)
+
 ***
 
 # [Mouse](https://en.wikipedia.org/wiki/Computer_mouse):
