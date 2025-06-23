@@ -21,9 +21,9 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 # [Case](https://en.wikipedia.org/wiki/Computer_case):
 
-![7000_1](https://github.com/user-attachments/assets/036785dd-795c-4b45-83a8-c259b14d36ce)
+![optiplex-5000sff-gallery-8](https://github.com/user-attachments/assets/adbb6fc2-7868-4470-a183-7f49bb66e7e2)
 
-![optiplex-7000t-gallery-2](https://github.com/user-attachments/assets/46461139-154e-4737-8feb-807db5146edd)
+![optiplex-5000sff-gallery-9](https://github.com/user-attachments/assets/c6d6c747-6656-49df-a718-e1d7aa0350a9)
 
 ## Power cable:
 
