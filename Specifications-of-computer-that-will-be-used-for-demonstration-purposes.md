@@ -11,7 +11,7 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 ![Hd87164ff6422408c9e33bed89156dde6K jpg_960x960q75](https://github.com/user-attachments/assets/0432950d-60d2-49d5-acc6-763c46e8763c)
 
-## Video cables:
+## Display cables:
 
 ![monitor-ports-feature-3718031](https://github.com/user-attachments/assets/ed176ade-6c40-4bbb-9ce7-7f29ba8baa2d)
 
