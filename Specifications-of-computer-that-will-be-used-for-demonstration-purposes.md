@@ -33,12 +33,6 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 # [Mouse](https://en.wikipedia.org/wiki/Computer_mouse):
 
-## with PS/2 cable:
-
-![s-l1200](https://github.com/user-attachments/assets/172a6c34-1867-4057-9cb7-122e773f82e3)
-
-## with USB cable:
-
 ![263455515-820c1c0b-3a98-467b-a973-acf0e01c995a](https://github.com/user-attachments/assets/f0ab9d92-6887-42fd-9d26-3f558c424eb0)
 
 ***
@@ -52,12 +46,6 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 ***
 
 # [Keyboard](https://en.wikipedia.org/wiki/Computer_keyboard):
-
-## with PS/2 cable:
-
-![HP-PS-2-Slim-Business-Keyboard-PS-2-N3R86AT-ABA](https://github.com/user-attachments/assets/126c80ff-8eb7-470d-895e-591a2895c598)
-
-## with USB cable:
 
 ![F7950930-01](https://github.com/user-attachments/assets/8a81e47d-accb-4073-b615-150528ff90b0)
 
