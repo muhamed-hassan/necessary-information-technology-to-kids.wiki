@@ -21,9 +21,7 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 # [Case](https://en.wikipedia.org/wiki/Computer_case):
 
-![optiplex-5000sff-gallery-8](https://github.com/user-attachments/assets/adbb6fc2-7868-4470-a183-7f49bb66e7e2)
-
-![optiplex-5000sff-gallery-9](https://github.com/user-attachments/assets/c6d6c747-6656-49df-a718-e1d7aa0350a9)
+![Dell-OptiPlex-5000-SFF-Desktop-Front-and-Back-2048x2048](https://github.com/user-attachments/assets/3ca6e5ef-995d-4965-88da-61712bcad5f9)
 
 ## Power cable:
 
