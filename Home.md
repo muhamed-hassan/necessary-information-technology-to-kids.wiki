@@ -8,6 +8,8 @@ A visual to any explained component shall be made.
 
 **`Proper age`** during this [phase](https://en.wikipedia.org/wiki/Primary_education): 12 years.
 
+Make sure the room where you sit with the computer have proper temperature ✅ via [AC](https://github.com/muhamed-hassan/self-care/wiki/Air-conditioners) or [fan](https://github.com/muhamed-hassan/self-care/wiki/Fans) besides being [clean ✅](https://github.com/muhamed-hassan/self-care/wiki/Cleaning-tools) from dust regularly. The surrounding air around the computer should not be too hot ⚠ 🚫 ❌ because it'll cause future problems to it in the future, so to avoid them air by having proper temperature ✅ inside the room.
+
 ***
 
 Check out this [**`sample contents`**](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Sample-contents) using [ms-windows os](https://en.wikipedia.org/wiki/Microsoft_Windows) computer.
