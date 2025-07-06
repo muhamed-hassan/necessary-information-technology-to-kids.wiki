@@ -11,7 +11,7 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 ![Hd87164ff6422408c9e33bed89156dde6K jpg_960x960q75](https://github.com/user-attachments/assets/0432950d-60d2-49d5-acc6-763c46e8763c)
 
-## Display cable:
+## Display cable [HDMI]:
 
 ![KW9A8735-min](https://github.com/user-attachments/assets/d47907f9-bab0-4b5d-8f8a-3082c97e4ba8)
 
@@ -19,7 +19,9 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 # [Case](https://en.wikipedia.org/wiki/Computer_case):
 
-![Dell-OptiPlex-5000-SFF-Desktop-Front-and-Back-2048x2048](https://github.com/user-attachments/assets/3ca6e5ef-995d-4965-88da-61712bcad5f9)
+![desktop-optiplex-7020-sff-black-gallery-1](https://github.com/user-attachments/assets/be96699e-3cd7-4245-9b77-2d73e292585c)
+
+![desktop-optiplex-7020-sff-black-gallery-3](https://github.com/user-attachments/assets/89094019-5bb8-4c90-84aa-b41b683b2285)
 
 ## Power cable:
 
