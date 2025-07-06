@@ -5,7 +5,11 @@ i5 cpu, 8 G RAM, 250 G HDD, [17 inch](https://en.wikipedia.org/wiki/Display_size
 
 # [Monitor](https://en.wikipedia.org/wiki/Computer_monitor):
 
-![se2422h_cfp_00030lf090_bk](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/0ad4a558-86a9-479b-83f9-962312ffcc8a)
+![1](https://github.com/user-attachments/assets/4d418f6a-2628-48d2-8cff-993dd061f118)
+
+![2](https://github.com/user-attachments/assets/9fd90f46-34be-4183-955c-8afe2a87f634)
+
+![3](https://github.com/user-attachments/assets/6222aa27-6304-4f2f-a9c2-020647102b28)
 
 ## Power cable:
 
