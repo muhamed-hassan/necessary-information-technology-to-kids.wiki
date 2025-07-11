@@ -14,10 +14,10 @@
 * What is the [internet](https://en.wikipedia.org/wiki/Internet)?
 
 * How to use basic programs as:
-  - [audio / video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
-  - [paint](https://en.wikipedia.org/wiki/Microsoft_Paint)
-  - [photo viewer](https://en.wikipedia.org/wiki/Windows_Photo_Viewer)
   - [notepad](https://en.wikipedia.org/wiki/Windows_Notepad)
+  - [photo viewer](https://en.wikipedia.org/wiki/Windows_Photo_Viewer)
+  - [paint](https://en.wikipedia.org/wiki/Microsoft_Paint)
+  - [audio / video player](https://en.wikipedia.org/wiki/Windows_Media_Player)
   - [web browser](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Web-browser)
 
 * Working with [folders](https://en.wikipedia.org/wiki/Directory_(computing)) and [files](https://en.wikipedia.org/wiki/Computer_file):
