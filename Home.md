@@ -1,3 +1,7 @@
+![HD-Hacker-Computer-Wallpaper](https://github.com/user-attachments/assets/8b898f4f-0738-4e3d-95c2-babf3b0d61f7)
+
+***
+
 ![Château_Frontenac_02](https://github.com/user-attachments/assets/c1d9b229-3229-4fbd-bc0c-38c35251f7b9)
 
 ![giphy-3](https://github.com/user-attachments/assets/01fb8fd0-9d2e-424d-b92e-b058403497f4)
